@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>Dashboard</h1>
+    <p>Welcome to your Dashboard</p>
+    {% if posts %}
+    <h2>Your Posts:</h2>
+    <ul>
+        {% for post in posts %}
+        <li>
+            <div class="card-mb-4">
+                <div class="card-body">
+                    <h2 class="card-title">{{post.content}}</h2>
+                    <p class="card-text"><small class="text-muted">Posted on {{post.created_at.strftime('%d/%b/%Y')}}</small></p>
+                </div>
+            </div>
+        </li>
+        {% endfor %}
+        </ul>
+    {% else %}
+    <p>You have no posts yet.</p>
+    {% endif %}
+    <a href="{{url_for('article')}}" class="btn btn-primary">Create New Post</a>
+
+
+
+{% endblock %}

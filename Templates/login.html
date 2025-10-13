@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>Login/Logan</h1>
+    <form  method="POST" action="{{url_for('login')}}">
+        <label for="email"> Email</label>
+        <input type="email" name="email" required>
+        <br> 
+        <br>
+        <br>
+        <label for="passwod" > Password</label>
+        <input type="password" name="password" required>
+        <br> 
+        <br>
+        <br>
+        <button type="submit"> Login</button>
+        <br>
+        <br>
+        <br>
+        <p>Yet To have an account? Don't woory you can sign up here, Yup!<a href="{{url_for('register')}}">Register</a></p>
+        <p>Go back to<a href="{{url_for('base')}}">Secret</a></p>
+        <p>Goofy ahh, forgot your paasword?<a href="#">Contact Mysterious dudes! </a></p>
+        <p>Need Help Clomsy? <a href="#">Contact Creepy Guys</a></p>
+    </form>    
+
+{% endblock %}

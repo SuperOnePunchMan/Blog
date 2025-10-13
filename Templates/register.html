@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+    <h3> Please Provide YoUr Details beloW</h3>
+    <form action="{{url_for('register')}}" method="post">
+        <label for="username" >Username BAKA</label>
+        <input type="text" name="username" id="" required >
+        <br>
+        <br>
+        <br>
+        <label for="email">Email</label>
+        <input type="email" name="email" placeholder="example.com" required>
+        <br>
+        <br>
+        <br>
+        <label for="password"> Password</label>
+        <input type="password" name="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must Contain At Least One Number, One Lower Case, One Upper Case and must have a minimum of 8 characters " required>
+        <br>
+        <br>
+        <br>
+        <label for="confirmpPassword"> Confirm Password like A Good boy:</label>
+        <input type="confirm_password" name="confirm_password" required>
+        <br>
+        <br>
+        <label for="Gender">Gender:</label>
+        <select name="gender" id="">
+            <option value="" disable>----Choose Your Gender-----</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+        <br>
+        <br>
+        <button type="submit" > Submit boy</button>
+        <br>
+        <br>
+        <a href="{{url_for('base')}}">Home</a>
+
+
+{% endblock %}
